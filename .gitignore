@@ -1,0 +1,25 @@
+# === Unreal Engine 5 생성물 ===
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+.vs/
+.idea/
+
+# === 플러그인 빌드 산출물 ===
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# === Monolith 플러그인 (재설치 대상 — 학습 콘텐츠 아님, 통째 무시) ===
+Plugins/Monolith/
+
+# === Claude 로컬 권한 설정 (개인 파일 — 커밋하지 않음) ===
+.claude/settings.local.json
+
+# 커밋 대상(참고): *.uproject, Config/**, Source/**, Content/**, .mcp.json, .claude/settings.json,
+#   Plugins/NiagaraUIRenderer/** (Binaries/Intermediate 제외)

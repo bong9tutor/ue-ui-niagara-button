@@ -1,0 +1,27 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.7",
+	"Category": "Samples",
+	"Description": "Niagara 이펙트가 버튼 안에서만 보이는 UE 5.7 샘플 (NiagaraUIRenderer + Clip to Bounds)",
+	"Modules": [
+		{
+			"Name": "NiagaraUIButton",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "Niagara",
+			"Enabled": true
+		},
+		{
+			"Name": "NiagaraUIRenderer",
+			"Enabled": true
+		},
+		{
+			"Name": "Monolith",
+			"Enabled": true
+		}
+	]
+}
